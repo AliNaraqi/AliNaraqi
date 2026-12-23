@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./hero-banner.svg" width="100%" alt="Ali Elahi Naraqi - Data Scientist, ML Engineer, Generative AI. Project areas: healthcare, gaming, fraud, documents, pharma">
 </p>
-## About Me
+
 
 I'm a data scientist and machine learning engineer based in Toronto. I build NLP systems, predictive models and LLM/RAG applications, and I like taking a project all the way from raw data to something people can use.
 
