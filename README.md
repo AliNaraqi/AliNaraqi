@@ -1,7 +1,6 @@
-# 👋 Ali Elahi Naraqi
-
-### 📊 Data Scientist · 🤖 Machine Learning Engineer · 📈 Data Analyst
-
+<p align="center">
+  <img src="./hero-banner.svg" width="100%" alt="Ali Elahi Naraqi - Data Scientist, ML Engineer, Generative AI. Project areas: healthcare, gaming, fraud, documents, pharma">
+</p>
 I am a data and machine learning professional with 4+ years of experience building NLP systems, predictive models, recommendation engines, analytics solutions, and LLM/RAG applications.
 
 I hold an M.Sc. in Computer Engineering from Polytechnique Montréal, where my research focused on healthcare NLP, symptom classification, and intelligent provider recommendation. I enjoy turning complex data into reliable models, actionable insights, and deployable products.
