@@ -1,11 +1,17 @@
 <p align="center">
   <img src="./hero-banner.svg" width="100%" alt="Ali Elahi Naraqi - Data Scientist, ML Engineer, Generative AI. Project areas: healthcare, gaming, fraud, documents, pharma">
 </p>
-I am a data and machine learning professional with 4+ years of experience building NLP systems, predictive models, recommendation engines, analytics solutions, and LLM/RAG applications.
+## About Me
 
-I hold an M.Sc. in Computer Engineering from Polytechnique Montréal, where my research focused on healthcare NLP, symptom classification, and intelligent provider recommendation. I enjoy turning complex data into reliable models, actionable insights, and deployable products.
+I'm a data scientist and machine learning engineer based in Toronto. I build NLP systems, predictive models and LLM/RAG applications, and I like taking a project all the way from raw data to something people can use.
 
-📍 Canada · Open to opportunities in Toronto and across Canada
+My master's research at Polytechnique Montréal was in healthcare NLP: classifying patient symptoms and recommending the right healthcare provider. Since then I've worked on fraud detection, document Q&A, pharma analytics and large-scale gaming data.
+
+- **Focus:** NLP and LLM applications, fraud and anomaly detection, healthcare data
+- **Education:** M.Sc. in Computer Engineering, Polytechnique Montréal
+- **Location:** Toronto, ON
+- **Open to:** Data Scientist and ML Engineer roles, hybrid or on-site
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/ali-elahi-naraqi)
 
 
 ## 🚀 Selected Impact
