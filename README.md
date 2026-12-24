@@ -20,15 +20,7 @@
 </table>
 
 
-I'm a data scientist and machine learning engineer based in Toronto. I build NLP systems, predictive models and LLM/RAG applications, and I like taking a project all the way from raw data to something people can use.
 
-My master's research at Polytechnique Montréal was in healthcare NLP: classifying patient symptoms and recommending the right healthcare provider. Since then I've worked on fraud detection, document Q&A, pharma analytics and large-scale gaming data.
-
-- **Focus:** NLP and LLM applications, fraud and anomaly detection, healthcare data
-- **Education:** M.Sc. in Computer Engineering, Polytechnique Montréal
-- **Location:** Toronto, ON
-- **Open to:** Data Scientist and ML Engineer roles, hybrid or on-site
-- **Contact:** [LinkedIn](https://www.linkedin.com/in/ali-elahi-naraqi)
 
 ## Technical Skills
 
