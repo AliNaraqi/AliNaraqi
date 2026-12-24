@@ -15,7 +15,7 @@
       <p><img src="./Card-education.svg" width="100%" alt="M.Sc. in Computer Engineering, Polytechnique Montréal"></p>
       <p><b>M.Sc. in Computer Engineering</b>, Polytechnique Montréal.</p>
       <p>My research was in healthcare NLP: classifying patient symptoms and recommending the right healthcare provider.</p>
-      <p>I've also wor
+  
   </tr>
 </table>
 
@@ -76,7 +76,6 @@
     <td width="50%" valign="top">
       <a href="https://github.com/AliNaraqi/Pharma-Commercial-Intelligence"><img src="./card-pharma.svg" width="100%" alt="Pharma Commercial Intelligence"></a>
       <h3><a href="https://github.com/AliNaraqi/Pharma-Commercial-Intelligence">Pharma Commercial Intelligence</a></h3>
-      <p><sub>Dec 2026</sub></p>
       <p>Demand forecasting, prescriber segmentation and targeting on real Medicare claims.</p>
       <p><b>Result:</b> <b>5.18% forecast error</b> (WAPE) on held-out 2024 data, vs 5.60% for the best baseline. 883,987 prescribers grouped into 8 segments.</p>
       <p><sub>Python · DuckDB · XGBoost · MLflow · Streamlit · Ollama</sub></p>
@@ -84,7 +83,6 @@
     <td width="50%" valign="top">
       <a href="https://github.com/AliNaraqi/Travel-Demand-Marketing-Intelligence"><img src="./card-travel.svg" width="100%" alt="Travel Demand and Marketing"></a>
       <h3><a href="https://github.com/AliNaraqi/Travel-Demand-Marketing-Intelligence">Travel Demand and Marketing</a></h3>
-      <p><sub>Dec 2026</sub></p>
       <p>Demand forecasting, booking windows and cancellation prediction on real hotel bookings.</p>
       <p><b>Result:</b> <b>ROC-AUC of about 0.81</b> for cancellations on held-out data from 119,390 bookings. The forecast beat the seasonal baseline at 7 and 30 days.</p>
       <p><sub>Python · DuckDB · scikit-learn · MLflow · Streamlit</sub></p>
@@ -94,7 +92,6 @@
     <td width="50%" valign="top">
       <a href="https://github.com/AliNaraqi/AI-Powered-AdTech-Performance-Analytics"><img src="./card-adtech.svg" width="100%" alt="AdTech Performance Analytics"></a>
       <h3><a href="https://github.com/AliNaraqi/AI-Powered-AdTech-Performance-Analytics">AdTech Performance Analytics</a></h3>
-      <p><sub>Dec 2026</sub></p>
       <p>Campaign KPIs, budget pacing, attribution and anomaly alerts, with a governed analytics agent.</p>
       <p><b>Result:</b> <b>24 of 24 benchmark questions</b> handled correctly: 18 answered and 6 unsafe or unsupported ones blocked. Synthetic data, 241,892 impressions.</p>
       <p><sub>Python · SQL · DuckDB · Streamlit · Docker</sub></p>
@@ -102,7 +99,6 @@
     <td width="50%" valign="top">
       <a href="https://github.com/AliNaraqi/AI-Powered-Business-Analytics"><img src="./card-business.svg" width="100%" alt="AI Business Analytics"></a>
       <h3><a href="https://github.com/AliNaraqi/AI-Powered-Business-Analytics">AI Business Analytics</a></h3>
-      <p><sub>Dec 2026</sub></p>
       <p>Ask business questions in plain English and see the SQL and rows behind each answer.</p>
       <p><b>Result:</b> <b>99K e-commerce orders</b> queried fully locally, with read-only access and answers withheld when there is no SQL evidence.</p>
       <p><sub>Agent Framework · Ollama · SQLite · Plotly · Streamlit</sub></p>
@@ -112,7 +108,6 @@
     <td width="50%" valign="top">
       <a href="https://github.com/AliNaraqi/LLM-Evaluation-Observability-Platform"><img src="./card-evaluation.svg" width="100%" alt="LLM Evaluation and Observability"></a>
       <h3><a href="https://github.com/AliNaraqi/LLM-Evaluation-Observability-Platform">LLM Evaluation and Observability</a></h3>
-      <p><sub>Dec 2026</sub></p>
       <p>API that scores RAG and LLM answers for retrieval quality and groundedness, and tracks latency and tokens.</p>
       <p><b>Result:</b> <b>Flags a regression</b> when a new version falls 5 points below its baseline. 24 automated tests passing.</p>
       <p><sub>FastAPI · RAGAS · MLflow · Langfuse · BEIR</sub></p>
@@ -120,7 +115,6 @@
     <td width="50%" valign="top">
       <a href="https://github.com/AliNaraqi/Real-Time-Fraud-Detection-and-Monitoring-Platform"><img src="./card-fraud.svg" width="100%" alt="Real-Time Fraud Detection"></a>
       <h3><a href="https://github.com/AliNaraqi/Real-Time-Fraud-Detection-and-Monitoring-Platform">Real-Time Fraud Detection</a></h3>
-      <p><sub>Jul 2026</sub></p>
       <p>Scores transactions, explains each decision, monitors drift and sets its threshold by business cost.</p>
       <p><b>Result:</b> <b>27% lower expected fraud cost</b> than with no screening, on a synthetic test set. Test ROC-AUC 0.73, recall 50%.</p>
       <p><sub>FastAPI · SHAP · MLflow · Evidently · Kafka · Docker</sub></p>
@@ -130,7 +124,6 @@
     <td width="50%" valign="top">
       <a href="https://github.com/AliNaraqi/Production-ETL-Pipeline"><img src="./card-data.svg" width="100%" alt="Production ETL Pipeline"></a>
       <h3><a href="https://github.com/AliNaraqi/Production-ETL-Pipeline">Production ETL Pipeline</a></h3>
-      <p><sub>May 2026</sub></p>
       <p>Orchestrated ingestion, data validation, SQL transformations and analytical marts.</p>
       <p><b>Result:</b> <b>Caught planted data errors</b> such as duplicate IDs and negative quantities, using 26 quality checks on 2,580 synthetic rows.</p>
       <p><sub>Python · Prefect · DuckDB · dbt</sub></p>
@@ -148,7 +141,6 @@
     <td width="50%" valign="top">
       <a href="https://github.com/AliNaraqi/RAINBOW-SIX-SIEGE-DATA-ANALYSIS-PROJECT"><img src="./card-gaming.svg" width="100%" alt="Rainbow Six Siege Analysis"></a>
       <h3><a href="https://github.com/AliNaraqi/RAINBOW-SIX-SIEGE-DATA-ANALYSIS-PROJECT">Rainbow Six Siege Analysis</a></h3>
-      <p><sub>Dec 2025</sub></p>
       <p>Player behaviour across operators, ranks, maps, platforms and weapons in Season 5 ranked play.</p>
       <p><b>Result:</b> <b>24M records from 445,223 matches</b>. Frost had the best win rate (53.2%), while Jäger was the most picked (6.8%).</p>
       <p><sub>Python · pandas · Data visualization</sub></p>
@@ -166,16 +158,5 @@
 
 
 
-## 🎓 Education
 
-M.Sc. in Computer Engineering
-Polytechnique Montréal · Montréal, Canada
 
-Research focus: healthcare NLP, symptom classification, and provider recommendation systems.
-
-## 🤝 Let's Connect
-
-🔗 [LinkedIn](https://www.linkedin.com/in/ali-elahi-naraqi)
-💻 [GitHub](https://github.com/AliNaraqi)
-
-🚀 Open to opportunities in Data Science, Applied Machine Learning, ML Engineering, and Data Analytics.
