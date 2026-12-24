@@ -18,6 +18,19 @@
       <p>I've also worked on document Q&amp;A, pharma analytics and large-scale gaming data.</p>
     </td>
   </tr>
+</table><table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><a href="https://www.linkedin.com/in/ali-elahi-naraqi"><img src="./card-connect.svg" width="100%" alt="Let's talk. Find me on LinkedIn"></a></p>
+      <p><b>Data Scientist &amp; Data Analyst</b> | 4+ Years of Experience | Python, SQL, Machine Learning, Databricks | Generative AI, LLMs, RAG &amp; AI Agents | M.Sc. in Computer Engineering from Polytechnique Montréal</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="./card-education.svg" width="100%" alt="M.Sc. in Computer Engineering"></p>
+      <p><b>M.Sc. in Computer Engineering</b>, Polytechnique Montréal.</p>
+      <p>My research was in healthcare NLP: classifying patient symptoms and recommending the right healthcare provider.</p>
+      <p>I've also worked on document Q&amp;A, pharma analytics and large-scale gaming data.</p>
+    </td>
+  </tr>
 </table>
 
 ## Education and Contact
