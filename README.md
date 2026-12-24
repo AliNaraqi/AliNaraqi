@@ -33,22 +33,7 @@
   </tr>
 </table>
 
-## Education and Contact
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="./card-education.svg" width="100%" alt="M.Sc. in Computer Engineering"></p>
-      <h3>M.Sc. in Computer Engineering</h3>
-      <p>Polytechnique Montréal. Research in healthcare NLP, symptom classification and provider recommendation systems.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><a href="https://www.linkedin.com/in/ali-elahi-naraqi"><img src="./card-connect.svg" width="100%" alt="Let's talk on LinkedIn"></a></p>
-      <h3><a href="https://www.linkedin.com/in/ali-elahi-naraqi">Connect on LinkedIn</a></h3>
-      <p>Open to Data Science, Applied Machine Learning, ML Engineering and Data Analytics roles in Toronto, hybrid or on-site.</p>
-    </td>
-  </tr>
-</table>
 I'm a data scientist and machine learning engineer based in Toronto. I build NLP systems, predictive models and LLM/RAG applications, and I like taking a project all the way from raw data to something people can use.
 
 My master's research at Polytechnique Montréal was in healthcare NLP: classifying patient symptoms and recommending the right healthcare provider. Since then I've worked on fraud detection, document Q&A, pharma analytics and large-scale gaming data.
