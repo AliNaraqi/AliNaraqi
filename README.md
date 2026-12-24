@@ -14,9 +14,8 @@
     <td width="50%" valign="top">
       <p><img src="./Card-education.svg" width="100%" alt="M.Sc. in Computer Engineering, Polytechnique Montréal"></p>
       <p><b>M.Sc. in Computer Engineering</b>, Polytechnique Montréal.</p>
-      <p>My research was in healthcare NLP: classifying patient symptoms and recommending the right healthcare provider.</p>
       <p>🏥 Developed a healthcare NLP classifier covering 25 symptom categories with 95% validation accuracy.</p>
-      <p>* 🔎 Built a recommendation system using more than 11,000 healthcare-provider records.</p>
+      <p>🔎 Built a recommendation system using more than 11,000 healthcare-provider records.</p>
   </tr>
 </table>
 
