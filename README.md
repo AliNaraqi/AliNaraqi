@@ -24,6 +24,26 @@ My master's research at Polytechnique Montréal was in healthcare NLP: classifyi
 
 ## 🧩 Featured Projects
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliNaraqi/Pharma-Commercial-Intelligence"><img src="./card-pharma.svg" width="100%" alt="Pharma Commercial Intelligence"></a>
+      <h3><a href="https://github.com/AliNaraqi/Pharma-Commercial-Intelligence">Pharma Commercial Intelligence</a></h3>
+      <p><sub>Dec 2026</sub></p>
+      <p>Demand forecasting, prescriber segmentation and targeting on real Medicare claims.</p>
+      <p><b>Result:</b> <b>5.18% forecast error</b> (WAPE) on held-out 2024 data, vs 5.60% for the best baseline. 883,987 prescribers grouped into 8 segments.</p>
+      <p><sub>Python · DuckDB · XGBoost · MLflow · Streamlit · Ollama</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliNaraqi/Travel-Demand-Marketing-Intelligence"><img src="./card-travel.svg" width="100%" alt="Travel Demand and Marketing"></a>
+      <h3><a href="https://github.com/AliNaraqi/Travel-Demand-Marketing-Intelligence">Travel Demand and Marketing</a></h3>
+      <p><sub>Dec 2026</sub></p>
+      <p>Demand forecasting, booking windows and cancellation prediction on real hotel bookings.</p>
+      <p><b>Result:</b> <b>ROC-AUC of about 0.81</b> for cancellations on held-out data from 119,390 bookings. The forecast beat the seasonal baseline at 7 and 30 days.</p>
+      <p><sub>Python · DuckDB · scikit-learn · MLflow · Streamlit</sub></p>
+    </td>
+  </tr>
+
 ### 🛡️ [Real-Time Fraud Detection and Monitoring Platform](https://github.com/AliNaraqi/Real-Time-Fraud-Detection-and-Monitoring-Platform)
 
 Cost-sensitive fraud modelling, FastAPI serving, SHAP explanations, MLflow tracking, Evidently drift monitoring, Kafka streaming, Prometheus, Grafana, Docker, CI, and automated tests.
