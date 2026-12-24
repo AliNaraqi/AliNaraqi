@@ -44,6 +44,8 @@ My master's research at Polytechnique Montréal was in healthcare NLP: classifyi
     </td>
   </tr>
 
+  </table>
+
 ### 🛡️ [Real-Time Fraud Detection and Monitoring Platform](https://github.com/AliNaraqi/Real-Time-Fraud-Detection-and-Monitoring-Platform)
 
 Cost-sensitive fraud modelling, FastAPI serving, SHAP explanations, MLflow tracking, Evidently drift monitoring, Kafka streaming, Prometheus, Grafana, Docker, CI, and automated tests.
