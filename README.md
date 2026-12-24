@@ -1,7 +1,6 @@
 <p align="center">
   <img src="./hero-banner.svg" width="100%" alt="Ali Elahi Naraqi - Data Scientist, ML Engineer, Generative AI. Project areas: healthcare, gaming, fraud, documents, pharma
-    M.Sc. in Computer Engineering
-Polytechnique Montréal · Montréal, Canada">
+    ">
 </p>
 
 
