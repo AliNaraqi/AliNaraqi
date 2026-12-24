@@ -8,7 +8,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><a href="https://www.linkedin.com/in/ali-elahi-naraqi"><img src="./card-connect.svg" width="100%" alt="Let's talk. Find me on LinkedIn"></a></p>
+      <p><a href="https://www.linkedin.com/in/ali-elahi-naraqi"><img src="./Card-connect.svg" width="100%" alt="Let's talk. Find me on LinkedIn"></a></p>
       <p><b>Data Scientist &amp; Data Analyst</b> | 4+ Years of Experience | Python, SQL, Machine Learning, Databricks | Generative AI, LLMs, RAG &amp; AI Agents | M.Sc. in Computer Engineering from Polytechnique Montréal</p>
     </td>
     <td width="50%" valign="top">
