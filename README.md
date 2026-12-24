@@ -15,7 +15,12 @@
       <p><img src="./Card-education.svg" width="100%" alt="M.Sc. in Computer Engineering, Polytechnique Montréal"></p>
       <p><b>M.Sc. in Computer Engineering</b>, Polytechnique Montréal.</p>
       <p>My research was in healthcare NLP: classifying patient symptoms and recommending the right healthcare provider.</p>
-  
+      <p>* 🏥 Developed a healthcare NLP classifier covering 25 symptom categories with 95% validation accuracy
+* 🔎 Built a recommendation system using more than 11,000 healthcare-provider records
+* 📊 Analyzed behavioural and operational datasets containing more than 24 million records
+* ⚡ Automated reporting workflows, reducing turnaround time from approximately two days to three hours
+* 📈 Delivered analytics that contributed to an approximately 15% increase in user engagement.</p>
+      
   </tr>
 </table>
 
